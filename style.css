@@ -1,0 +1,217 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff8f2;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#fff;
+}
+
+.navbar-brand{
+    color:#b86b3d;
+    font-size:28px;
+}
+
+.nav-link{
+    color:#555;
+    font-weight:500;
+    margin-left:15px;
+}
+
+.nav-link:hover{
+    color:#c97b63;
+}
+
+
+/* Hero Section */
+
+.hero{
+    background:#fdf3ea;
+    padding:80px 0;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#7a4a2f;
+    font-weight:bold;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+    color:#666;
+}
+
+.hero-img{
+    width:75%;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+
+/* Buttons */
+
+.btn-warning{
+    background:#d99058;
+    border:none;
+    color:white;
+    padding:10px 25px;
+}
+
+.btn-warning:hover{
+    background:#b86b3d;
+    color:white;
+}
+
+.btn-outline-warning{
+    color:#b86b3d;
+    border:1px solid #b86b3d;
+}
+
+.btn-outline-warning:hover{
+    background:#b86b3d;
+    color:white;
+}
+
+/* Section Heading */
+
+h2{
+    color:#7a4a2f;
+    font-weight:bold;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+    box-shadow:0 5px 12px rgba(0,0,0,.1);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:300px;
+    object-fit:cover;
+}
+
+.card-body h5{
+    color:#7a4a2f;
+    font-weight:600;
+}
+
+.card-body p{
+    color:#d99058;
+    font-weight:bold;
+}
+
+/* Featured */
+
+#featured{
+    background:#fffaf5;
+}
+
+/* About */
+
+#about{
+    line-height:30px;
+}
+
+#about p{
+    width:70%;
+    margin:auto;
+    color:#666;
+}
+
+
+/* Contact */
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+}
+
+/* Footer */
+
+footer{
+    background:#6f4e37;
+}
+
+footer h4{
+    margin-bottom:10px;
+}
+
+footer i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.smLink {
+    color: white;
+    margin-right: 10px;
+}
+
+footer i:hover{
+    color:#ffd27f;
+}
+
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.hero{
+    text-align:center;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero-img{
+    margin-top:40px;
+}
+
+#about p{
+    width:100%;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+    padding:50px 0;
+}
+
+.hero h1{
+    font-size:32px;
+}
+
+.card img{
+    height:200px;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+}
+
